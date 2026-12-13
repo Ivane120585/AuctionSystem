@@ -4,3 +4,20 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+  - package-ecosystem: "npm"
+    directory: "/src/Presentation/SpaWeb"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "nuget"
+    directories:
+      - "/Tests/Api.IntegrationTests"
+      - "/Tests/Application.UnitTests"
+      - "/Tests/Persistence.IntegrationTests"
+      - "/src/Core/Application"
+      - "/src/Core/Common"
+      - "/src/Core/Domain"
+      - "/src/Infrastructure/AuctionSystem.Infrastructure"
+      - "/src/Infrastructure/Persistence"
+      - "/src/Presentation/Api"
+    schedule:
+      interval: "weekly"
